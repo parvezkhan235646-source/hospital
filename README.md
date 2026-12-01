@@ -41,7 +41,7 @@ A console-based Hospital Management System developed using C++. This project man
 3. Compile the source file:
 
    ```bash
-   g++ main.cpp -o hospital.exe
+   g++ hospital.cpp -o hospital.exe
    ```
 
 4. Run the program:
